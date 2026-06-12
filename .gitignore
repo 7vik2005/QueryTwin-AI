@@ -1,0 +1,62 @@
+# ============================================================
+# QueryTwin AI — .gitignore
+# ============================================================
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# ---------- Virtual Environments ----------
+venv/
+.venv/
+env/
+ENV/
+
+# ---------- IDE / Editor ----------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ---------- Jupyter ----------
+.ipynb_checkpoints/
+*.ipynb
+
+# ---------- ML Artifacts ----------
+artifacts/*.pkl
+artifacts/*.joblib
+artifacts/*.bin
+
+# ---------- Data ----------
+data/raw/*.csv
+data/raw/*.tsv
+data/raw/*.zip
+data/processed/*.parquet
+data/processed/*.csv
+
+# ---------- Logs ----------
+logs/
+
+# ---------- Environment ----------
+.env
+.env.local
+
+# ---------- Testing ----------
+.pytest_cache/
+htmlcov/
+.coverage
+coverage.xml
+
+# ---------- Distribution ----------
+*.tar.gz
+*.whl

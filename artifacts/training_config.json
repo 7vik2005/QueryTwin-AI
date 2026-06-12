@@ -1,0 +1,24 @@
+{
+    "version": "2.0.0",
+    "xgboost_params": {
+        "n_estimators": 300,
+        "max_depth": 8,
+        "learning_rate": 0.08,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "min_child_weight": 3,
+        "gamma": 0.1,
+        "reg_alpha": 0.1,
+        "reg_lambda": 1.0,
+        "random_state": 42,
+        "eval_metric": "logloss",
+        "n_jobs": -1
+    },
+    "tfidf_max_features": 5000,
+    "test_size": 0.2,
+    "cv_folds": 5,
+    "random_state": 42,
+    "training_time_seconds": 2066.7,
+    "n_handcrafted_features": 22,
+    "n_frequency_features": 3
+}
